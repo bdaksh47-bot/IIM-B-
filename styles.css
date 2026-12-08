@@ -5,8 +5,9 @@
   --paper: #f8f7f3;
   --paper-deep: #f0efe9;
   --gold: #b99a63;
+  --gold-text: #816637;
   --charcoal: #292d32;
-  --muted: #777b80;
+  --muted: #62666b;
   --line: #d9d8d1;
   --white: #fffefa;
   --serif: "Iowan Old Style", "Baskerville", "Palatino Linotype", Georgia, serif;
@@ -45,7 +46,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
 .eyebrow__line { width: 34px; height: 1px; background: var(--gold); }
 h1, h2 { margin: 0; color: var(--navy); font-family: var(--serif); font-weight: 400; letter-spacing: -.055em; }
 h1 { max-width: 620px; font-size: clamp(62px, 8vw, 104px); line-height: .91; }
-h1 em, h2 em { color: var(--gold); font-weight: 400; }
+h1 em, h2 em { color: var(--gold-text); font-weight: 400; }
 .hero-intro { margin: 28px 0 0; color: #5d6268; font-family: var(--serif); font-size: clamp(18px, 2vw, 21px); }
 .hero-links { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 38px; }
 .text-link { display: inline-flex; align-items: center; gap: 13px; padding: 0 0 8px; border-bottom: 1px solid var(--gold); color: var(--navy); font-size: 11px; letter-spacing: .06em; text-decoration: none; transition: gap .2s ease; }
@@ -84,7 +85,7 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .particulars-list__row { display: grid; grid-template-columns: minmax(130px, .72fr) minmax(0, 1.28fr); gap: 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .particulars-list dt { color: var(--muted); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
 .particulars-list dd { margin: 0; color: var(--charcoal); font-size: 13px; }
-.pending-value { color: #898a88 !important; font-style: italic; }
+.pending-value { color: var(--muted) !important; font-style: italic; }
 
 .practice-section { background: var(--paper-deep); }
 .practice-intro { display: grid; grid-template-columns: .9fr 1.1fr; align-items: end; gap: clamp(50px, 10vw, 140px); }
@@ -98,7 +99,7 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .practice-group__heading p { margin: 0; color: var(--muted); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
 .practice-list { margin: 0; padding: 0; list-style: none; }
 .practice-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 0; border-top: 1px solid #d8d6ce; color: #4f5459; font-size: 12px; }
-.practice-list__status { flex: 0 0 auto; color: #888981; font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
+.practice-list__status { flex: 0 0 auto; color: var(--muted); font-size: 9px; letter-spacing: .12em; text-transform: uppercase; }
 .practice-footnote { margin: 16px 0 0; color: var(--muted); font-size: 10px; }
 .practice-footnote span { margin-right: 5px; color: var(--gold); }
 
