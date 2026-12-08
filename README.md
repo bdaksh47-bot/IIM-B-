@@ -44,4 +44,9 @@ The project is a static site and needs no build configuration.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 4. Wait for the Pages deployment workflow to finish. Confirm the site loads over HTTPS and test it at its public URL before including that URL in the final report.
 
-The repository URL supplied for this project is [github.com/bdaksh47-bot/IIM-B-](https://github.com/bdaksh47-bot/IIM-B-). A working public Pages URL has not yet been verified.
+## Project links
+
+- Live website: [https://bdaksh47-bot.github.io/IIM-B-/](https://bdaksh47-bot.github.io/IIM-B-/) — verified over HTTPS on 8 December 2026; the page returned HTTP 200 and included the expected title, professional name, telephone number, and practice-area section.
+- GitHub repository: [https://github.com/bdaksh47-bot/IIM-B-](https://github.com/bdaksh47-bot/IIM-B-)
+
+The advocate has approved this academic project preview. The proposed service list and incomplete professional particulars remain marked for confirmation. That project approval does not establish completion of any separate professional-compliance or Bar Council process for public professional advertising. Review the current Rule 36 requirements before using the site as a professional website.
